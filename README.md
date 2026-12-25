@@ -5,13 +5,15 @@
 We answer Question 4.1 of Ge, Li, Tang and Zhou (arXiv:2402.01085v1, §4.1, p. 15) for m centered Gaussian samples whose d Frobenius coordinate vectors across samples are mutually independent Nₘ(0,K) vectors. For self-adjoint matrices of order n over the reals, complex numbers or quaternions, put β=1,2,4, respectively, and d=n+β binom(n,2). If K has rank k>0, diagonalizing K gives the sharp upper bound βn(k−1)(d−1)/[d(kd+2)] for the mean DDVV quotient. The deficit is an integral of squared differences. For n>1, equality holds exactly when the positive eigenvalues of K coincide.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25617488](https://doi.org/10.5281/zenodo.25617488)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25617487](https://doi.org/10.5281/zenodo.25617487)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ge-li-tang-zhou-ddvv-gaussian-quotient](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ge-li-tang-zhou-ddvv-gaussian-quotient?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ge-li-tang-zhou-ddvv-gaussian-quotient?version=1
+Haobo Ma, Wenlin Zhang (2026). A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou. Mathesis, version 1. https://doi.org/10.5281/zenodo.25617488
 
 ## Statement progress
 
