@@ -1,0 +1,317 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp covariance bound for the Gaussian DDVV quotient - An answer to the question of Ge, Li, Tang and Zhou},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Random matrices; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathbb F}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{A sharp covariance bound for the Gaussian DDVV quotient\\
+\large An answer to the question of Ge, Li, Tang and Zhou}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Question 4.1 of Ge, Li, Tang and Zhou (arXiv:2402.01085v1,
+\S4.1, p.~15) for $m$ centered Gaussian samples whose $d$ Frobenius
+coordinate vectors across samples are mutually independent $N_m(0,K)$ vectors.
+For self-adjoint matrices of order $n$ over the reals, complex numbers
+or quaternions, put $\beta=1,2,4$, respectively, and $d=n+\beta\binom n2$.
+If $K$ has rank $k>0$, diagonalizing $K$ gives the sharp upper bound
+$\beta n(k-1)(d-1)/[d(kd+2)]$ for the mean DDVV quotient.
+The deficit is an integral of squared differences. For $n>1$, equality
+holds exactly when the positive eigenvalues of $K$ coincide.
+\end{abstract}
+
+\section{The question and the answer}
+Ge, Li, Tang and Zhou \cite[\S4.1, Question 4.1, p.~15]{survey} ask
+\begin{quote}
+\textquotedblleft What can we expect for the quotient
+\[
+ \frac{\sum_{r,s=1}^m \norm{[B_r,B_s]}^2}
+ {(\sum_{r=1}^m\norm{B_r}^2)^2}\,?
+\]
+What is the expectation of the commutators of random matrices in certain
+categories like GOE, GUE, and GSE?''
+\end{quote}
+Write $Q(B)$ for this quotient, with $Q(0)=0$.
+Here $[X,Y]=XY-YX$ and $\norm X^2=\sum_{i,j}|X_{ij}|^2$.
+Ge, Li and Zhou posed the second question in \cite[p.~5, item (1)]{early}.
+The joint law matters even for identical marginals.
+
+\begin{theorem}\label{main}
+Let $m,n\ge1$ be integers, $\F=\mathbb R,\mathbb C$ or $\mathbb H$,
+$\beta=\dim_{\mathbb R}\F$ and $d=n+\beta\binom n2$.
+In a real Frobenius orthonormal basis of the space of self-adjoint
+$n\times n$ matrices over $\F$, let the $d$ coordinate vectors across
+$B_1,\ldots,B_m$ be mutually independent $N_m(0,K)$ vectors, where $K$ is
+positive semidefinite of rank $k\ge1$. Then $\E[B_r,B_s]=0$ for all
+$r,s$, and
+\begin{equation}\label{bound}
+ \E\frac{\sum_{r,s=1}^m\norm{B_rB_s-B_sB_r}^2}
+ {(\sum_{r=1}^m\norm{B_r}^2)^2}
+ \le \frac{\beta n(d-1)(k-1)}{d(kd+2)}
+\end{equation}
+in Frobenius norm, with value zero at the zero family.
+Equality holds if and only if $n=1$ or all positive eigenvalues of $K$ coincide.
+\end{theorem}
+
+\begin{corollary}\label{iid}
+Let $B_1,\ldots,B_m$ be independent GOE, GUE or GSE matrices
+of order $n$ ($m,n\ge1$), with independent $N(0,\sigma^2)$ coordinates
+in a real Frobenius orthonormal basis of the corresponding self-adjoint
+space, $\sigma>0$. Then
+\begin{equation}\label{answer}
+ \E\frac{\sum_{r,s=1}^m\norm{B_rB_s-B_sB_r}^2}
+ {(\sum_{r=1}^m\norm{B_r}^2)^2}
+ =\frac{\beta n(d-1)(m-1)}{d(md+2)},
+ \qquad d=n+\beta\binom n2,
+\end{equation}
+where $\beta=1,2,4$ respectively in the real, complex and quaternionic Frobenius norms.
+\end{corollary}
+\noindent Corollary~\ref{iid} follows from Theorem~\ref{main} with $K=\sigma^2 I_m$.
+For a second derivation using Lupu and Kopp--Miller, see the end of \S\ref{two}.
+
+\section{The contribution of two matrices}\label{two}
+Use the real inner product $\langle X,Y\rangle=\operatorname{Re}\tr(X^*Y)$,
+where $X^*$ denotes conjugate transpose. A self-adjoint matrix has $n$
+real diagonal entries and $\binom n2$ free entries in $\F$ above the diagonal.
+Each free off-diagonal entry occurs twice in the squared norm.
+Thus the real coordinates are the diagonal entries and the real components
+of $\sqrt2 X_{ij}$ for $i<j$. This gives dimension $d$ and fixes the
+variance convention in all three ensembles.
+
+Let $G$ have independent standard normal coordinates in this space.
+For fixed self-adjoint $X$,
+\begin{equation}\label{fixed}
+ \E\norm{[X,G]}^2=\beta\big(n\norm X^2-(\tr X)^2\big).
+\end{equation}
+For the real and complex cases see the final equalities in the proofs of
+Lemma 2.4 in Ge and Tang \cite[p.~91]{gt} and Ge, Xu, You and Zhou
+\cite[p.~8]{gxyz}, respectively. Expansion in coordinates gives the basis
+sums there, and scaling removes the unit norm restriction.
+In all three cases, \eqref{fixed} also follows from Lupu
+\cite[Lemma 4.3, (4.2), (4.4), (4.6), p.~20]{lupu}.
+Take twice the difference of the real trace means for $GX^2G$ and
+$GXGX$, using the test pairs $(X^2,I_n)$ and $(X,X)$.
+
+To see \eqref{fixed} directly, diagonalize $X$ by the spectral theorem
+(over $\mathbb H$ see Lupu \cite[\S2.1, p.~3]{lupu}).
+Write $\lambda_1,\ldots,\lambda_n$ for the real eigenvalues.
+Unitary conjugation preserves the Frobenius norm by preservation of
+column and row lengths, so $G$ stays standard Gaussian.
+
+The real trace is invariant by $\operatorname{Re}(ab)=\operatorname{Re}(ba)$.
+The $(i,j)$ entry of the bracket is $(\lambda_i-\lambda_j)G_{ij}$.
+As $\E|G_{ij}|^2=\beta/2$ for $i<j$, summing gives
+$\beta\sum_{i<j}(\lambda_i-\lambda_j)^2$, which expands to \eqref{fixed}.
+For an independent copy $H$, we have $\E\norm H^2=d$ and
+$\E(\tr H)^2=n$. Thus
+\begin{equation}\label{pair}
+ D:=\E\norm{[H,G]}^2=\beta n(d-1).
+\end{equation}
+The same value follows from Lupu's Gaussian contractions
+\cite[(2.5), p.~10, and Lemma 4.3, p.~20]{lupu}.
+Indeed $\norm{[H,G]}^2=2\operatorname{Re}\tr(H^2G^2-HGHG)$.
+The first and third pairing coefficients in the $\nu=(4)$ rows
+of \cite[\S3.1, p.~11]{lupu} give the means of the two
+real traces, respectively. For $\beta=1,2,4$ in turn these are
+\[
+ \left(\tfrac{n(n+1)^2}4,\tfrac{n(n+3)}4\right),\quad
+ (n^3,n),\quad \big(n(2n-1)^2,n(3-2n)\big).
+\]
+Only the pairing of like matrices contributes by independence.
+For equal scales, Kopp and Miller \cite[Lemma 2.2, (2.2), p.~5]{km}
+then give Corollary~\ref{iid} directly. After dividing out $\sigma$, take
+the numerator as their quartic in $md$ variables with $B=I$ and
+$\alpha=2$. The gamma factor is $1/[md(md+2)]$ and the numerator
+has mean $m(m-1)D$. Unequal variances break this radial symmetry.
+
+\section{The exact deficit}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Write $B_r=\sum_u b_{ru}E_u$ in the given basis. Since
+$\E(b_{ru}b_{sv})=K_{rs}\delta_{uv}$, bilinearity gives
+$\E[B_r,B_s]=K_{rs}\sum_u[E_u,E_u]=0$. All products are integrable
+by finite second moments.
+
+An orthogonal change $C_i=\sum_r O_{ir}B_r$ preserves
+$S=\sum_r\norm{B_r}^2$. It also preserves the numerator $N$ of $Q$.
+In $[C_i,C_j]=\sum_{r,s}O_{ir}O_{js}[B_r,B_s]$, summing the squared
+norms over $i,j$ contracts the two pairs of coefficients to Kronecker
+deltas. Choose $O$ diagonalizing $K$. The nonzero rows are now independent
+matrices $C_i=\sqrt{x_i}G_i$, $1\le i\le k$, where $x_i>0$ are the
+positive eigenvalues and $G_i$ are independent standard copies of $G$.
+Zero rows can be discarded, and $S>0$ almost surely.
+
+For $t\ge0$ set
+\[
+ a_i=\frac{x_i}{1+2tx_i},\quad A=\sum_i a_i,\quad P=\sum_i a_i^2,
+ \qquad L(t)=\prod_i(1+2tx_i)^{-d/2}.
+\]
+Multiplying the density by $e^{-tS}$ changes each coordinate exponent
+from $-z^2/(2x_i)$ to $-z^2/(2a_i)$. Its integral changes by
+$\sqrt{a_i/x_i}$, so $\E e^{-tS}=L(t)$. After normalization the rows
+remain independent with coordinate variances $a_i$. By \eqref{pair},
+\[
+ \E(Ne^{-tS})=L(t)D(A^2-P),\qquad
+ \E(S^2e^{-tS})=L(t)(d^2 A^2+2dP).
+\]
+Indeed each ordered pair $i\ne j$ contributes $Da_i a_j$ under the
+normalized law. Under that law $S$ has mean $dA$ and variance $2dP$,
+since a squared $N(0,a_i)$ coordinate has variance $2a_i^2$.
+
+Now integrate with weight $t$ over $[0,\infty)$. Tonelli's theorem and $\int_0^\infty t e^{-tS}\,dt=S^{-2}$ give
+$\E Q$ and $1$, respectively. Both integrals are finite since
+$0\le A^2-P\le A^2$. Multiply the second by the right side of
+\eqref{bound} and subtract the first. Using
+$kP-A^2=\sum_{i<j}(a_i-a_j)^2$ gives
+\begin{equation}\label{gap}
+ \frac{D(k-1)}{d(kd+2)}-\E Q
+ =\frac{D(d+2)}{kd+2}\int_0^\infty t L(t)
+ \sum_{i<j}\left(\frac{x_i-x_j}{(1+2tx_i)(1+2tx_j)}\right)^2dt .
+\end{equation}
+For $n>1$, $D>0$ and any unequal pair makes the integrand positive for
+every $t>0$. For $k=1$ the sum is empty. For $n=1$ the matrices are real
+scalars. This proves the bound and both directions of the equality claim.
+\end{proof}
+
+For example, two samples with the same positive marginal variance
+can coincide, giving zero, or be independent, giving $D/[2d(d+1)]$.
+More generally, at fixed common marginal variance $\sigma^2>0$ and $n>1$,
+independence uniquely maximizes the mean among the laws in
+Theorem~\ref{main}. Indeed $(k-1)/(kd+2)$ increases strictly with $k$,
+so a maximizer has rank $m$ and equal eigenvalues, forcing $K=\sigma^2 I_m$.
+
+\section{Conditioning on the lengths}
+The pair computation also applies to non-Gaussian lengths. A standard
+Gaussian has uniform direction independent of its length
+\cite[Exercise 3.3.7, p.~52]{vershynin}, since in polar coordinates its
+density factors as a constant times $r^{d-1}e^{-r^2/2}\,dr$ times
+uniform angular measure (an independent fair sign for $d=1$).
+As the mean squared length is $d$, \eqref{pair} gives
+$\E\norm{[U,V]}^2=D/d^2$ for independent uniform unit directions $U,V$.
+For comparison, B\"ottcher and Wenzel
+\cite[Theorem 1.1, p.~217, Example 2.3, p.~222]{bw}
+obtain $2/n-2/n^3$ for unit directions and $2n^3-2n$ for
+standard Gaussians on \emph{all} real matrices, matching the two
+complex self-adjoint means. For traceless Hermitian matrices
+the Gaussian numerator also occurs in Oda and Sugino
+\cite[\S3, p.~9 and \S4.1, (4.1), pp.~10--11]{os}.
+Removing scalar parts leaves commutators unchanged and lowers the denominator
+unless every matrix is traceless, since
+$\norm{X-(\tr X)I_n/n}^2=\norm X^2-(\tr X)^2/n$ for self-adjoint $X$.
+
+\begin{corollary}\label{angular}
+Let $U_1,\ldots,U_m$ be independent uniform Frobenius unit vectors in
+the self-adjoint $n\times n$ matrices over $\mathbb R,\mathbb C$ or
+$\mathbb H$, with $m,n\ge1$, $\beta=1,2,4$ respectively and
+$d=n+\beta\binom n2$. Take nonnegative radii $R=(R_i)$ independent
+of the directions with $S=\sum_i R_i^2>0$ almost surely.
+For $B_i=R_iU_i$, $p_i=R_i^2/S$ and the Frobenius norm,
+\[
+ \E\left(\frac{\sum_{i,j=1}^m\norm{B_iB_j-B_jB_i}^2}{S^2}
+ \,\middle|\,R\right)
+ =\frac{\beta n(d-1)}{d^2}\left(1-\sum_i p_i^2\right)
+ \le \frac{\beta n(d-1)}{d^2}(1-1/m).
+\]
+For $n>1$ equality holds exactly at equal radii.
+\end{corollary}
+\begin{proof}
+Each distinct ordered pair contributes $p_i p_j D/d^2$ conditionally.
+Sum and use $\sum_i(p_i-1/m)^2=\sum_i p_i^2-1/m$.
+\end{proof}
+
+\section{Two norms for the symplectic ensemble}
+For quaternionic $X=Z+Wj$ with complex $Z,W$, Ge, Li and Zhou \cite[p.~11, (3.1)--(3.2)]{glz}
+use the representation recalled in \cite[\S3.2, p.~11]{survey}
+\[
+ \Psi(X)=\begin{pmatrix}Z&W\\-\overline W&\overline Z\end{pmatrix}.
+\]
+The rule $jz=\bar z j$ for complex $z$, together with $j^2=-1$,
+gives $\Psi(XY)=\Psi(X)\Psi(Y)$ by block multiplication.
+The four blocks give $\norm{\Psi(X)}^2=2\norm X^2$.
+The numerator doubles and the denominator quadruples, so
+$Q(\Psi(B))=Q(B)/2$ even at zero. The bound and deficit both halve.
+For independent equal-scale GSE samples,
+\[
+ \E Q(\Psi(B))=\frac{2n(m-1)(d-1)}{d(md+2)},\qquad d=n+4\binom n2.
+\]
+
+\begingroup
+\raggedright
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/GaussianDDVV.lean}{\texttt{GaussianDDVV.lean}},
+\texttt{goe\_expectation}, \texttt{gue\_expectation} and
+\texttt{gse\_expectation} prove \eqref{answer} for the real, complex
+and quaternionic laws, respectively.
+In \href{https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/GaussianDDVVComplexRepresentation.lean}{\texttt{GaussianDDVVComplexRepresentation.lean}},
+\texttt{quotient\_half} proves the pointwise conversion and
+\texttt{gse\_complex\_expectation} proves the represented mean.
+For the underlying calculation,
+\href{https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/HermitianCommutatorCount.lean}{\texttt{HermitianCommutatorCount.lean}}
+(\texttt{tensor\_energy}) gives the ordered basis sum $D$,
+\href{https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Topology/Measures/NormalizedGaussianFourthMoment.lean}{\texttt{NormalizedGaussianFourthMoment.lean}}
+(\texttt{fourth\_orthonormal}) gives the normalized fourth moments, and
+\href{https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Topology/Measures/GaussianAlternatingQuotient.lean}{\texttt{GaussianAlternatingQuotient.lean}}
+(\texttt{expectation}) gives the common-scale mean for alternating
+bilinear maps. Equations (1), (3)--(5), the matrix mean and
+Corollary~3 have written proofs above. The accompanying \texttt{verify.py} checks
+the basis sum and the algebra in \eqref{gap} on finite sets.\par
+
+\small
+\begin{thebibliography}{10}
+\setlength{\itemsep}{2pt}
+\bibitem{survey} J. Ge, F. Li, Z. Tang and Y. Zhou,
+\emph{A survey on the DDVV-type inequalities},
+\href{https://arxiv.org/pdf/2402.01085v1}{arXiv:2402.01085v1} (2024).
+Published as \emph{A Survey on the DDVV-type Inequalities},
+\href{https://doi.org/10.11845/sxjz.2024001a}{Advances in Mathematics (China)
+53 (2024), 449--467}, Question 4.1, p.~461.
+\bibitem{early} J. Ge, F. Li and Y. Zhou,
+\emph{Some generalizations of the DDVV-type inequalities},
+\href{https://arxiv.org/pdf/1807.07307v1}{arXiv:1807.07307v1} (2018).
+\bibitem{gt} J. Ge and Z. Tang, \emph{A proof of the DDVV conjecture and its equality case},
+\href{https://doi.org/10.2140/pjm.2008.237.87}{Pacific Journal of Mathematics 237 (2008), 87--95}.
+\bibitem{gxyz} J. Ge, S. Xu, H. You and Y. Zhou, \emph{DDVV-type inequality for Hermitian matrices},
+\href{https://arxiv.org/pdf/1610.05020v2}{arXiv:1610.05020v2} (2017).
+\bibitem{lupu} T. Lupu, \emph{Topological expansion in isomorphism theorems between matrix-valued fields and random walks},
+\href{https://arxiv.org/pdf/1908.06732v3}{arXiv:1908.06732v3} (2021),
+\href{https://doi.org/10.1214/21-AIHP1198}{doi:10.1214/21-AIHP1198}.
+\bibitem{km} G. S. Kopp and S. J. Miller, \emph{Spherical Matrix Ensembles},
+\href{https://arxiv.org/pdf/1501.01848v2}{arXiv:1501.01848v2} (2015).
+\bibitem{vershynin} R. Vershynin,
+\emph{High-Dimensional Probability: An Introduction with Applications in Data Science},
+\href{https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-1.pdf}{first edition, online text dated May 20, 2024}.
+\bibitem{bw} A. B\"ottcher and D. Wenzel, \emph{How big can the commutator of two matrices be and how big is it typically?}
+\href{https://doi.org/10.1016/j.laa.2005.02.012}{Linear Algebra and its Applications 403 (2005), 216--228}.
+\bibitem{os} S. Oda and F. Sugino, \emph{Gaussian and Mean Field Approximations for Reduced Yang-Mills Integrals},
+\href{https://arxiv.org/pdf/hep-th/0011175v4}{arXiv:hep-th/0011175v4} (2001).
+\bibitem{glz} J. Ge, F. Li and Y. Zhou,
+\emph{Some generalizations of the DDVV and BW inequalities},
+\href{https://arxiv.org/pdf/1807.07307v2}{arXiv:1807.07307v2} (2020),
+\href{https://doi.org/10.1090/tran/8360}{Transactions of the AMS 374 (2021), 5331--5348}.
+\end{thebibliography}
+\endgroup
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

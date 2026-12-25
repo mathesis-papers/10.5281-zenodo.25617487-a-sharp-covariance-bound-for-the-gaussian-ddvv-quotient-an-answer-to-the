@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "20ba6becf28c8930343e8e48bd7218e07929e18e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/GaussianDDVV.lean"
+      },
+      "lineage": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:s1",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\F": "\\mathbb F",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ge-li-tang-zhou-ddvv-gaussian-quotient",
+      "scope": "in_scope",
+      "statement": "Let $m,n\\ge1$ be integers, $\\F=\\mathbb R,\\mathbb C$ or $\\mathbb H$,\n$\\beta=\\dim_{\\mathbb R}\\F$ and $d=n+\\beta\\binom n2$.\nIn a real Frobenius orthonormal basis of the space of self-adjoint\n$n\\times n$ matrices over $\\F$, let the $d$ coordinate vectors across\n$B_1,\\ldots,B_m$ be mutually independent $N_m(0,K)$ vectors, where $K$ is\npositive semidefinite of rank $k\\ge1$. Then $\\E[B_r,B_s]=0$ for all\n$r,s$, and\n\\begin{equation}\n \\E\\frac{\\sum_{r,s=1}^m\\norm{B_rB_s-B_sB_r}^2}\n {(\\sum_{r=1}^m\\norm{B_r}^2)^2}\n \\le \\frac{\\beta n(d-1)(k-1)}{d(kd+2)}\n\\end{equation}\nin Frobenius norm, with value zero at the zero family.\nEquality holds if and only if $n=1$ or all positive eigenvalues of $K$ coincide.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou",
+      "toolchain": null,
+      "version": 1,
+      "work": "ge-li-tang-zhou-ddvv-gaussian-quotient"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "20ba6becf28c8930343e8e48bd7218e07929e18e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/GaussianDDVV.lean"
+      },
+      "lineage": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:s2",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\F": "\\mathbb F",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ge-li-tang-zhou-ddvv-gaussian-quotient",
+      "scope": "in_scope",
+      "statement": "Let $B_1,\\ldots,B_m$ be independent GOE, GUE or GSE matrices\nof order $n$ ($m,n\\ge1$), with independent $N(0,\\sigma^2)$ coordinates\nin a real Frobenius orthonormal basis of the corresponding self-adjoint\nspace, $\\sigma>0$. Then\n\\begin{equation}\n \\E\\frac{\\sum_{r,s=1}^m\\norm{B_rB_s-B_sB_r}^2}\n {(\\sum_{r=1}^m\\norm{B_r}^2)^2}\n =\\frac{\\beta n(d-1)(m-1)}{d(md+2)},\n \\qquad d=n+\\beta\\binom n2,\n\\end{equation}\nwhere $\\beta=1,2,4$ respectively in the real, complex and quaternionic Frobenius norms.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou",
+      "toolchain": null,
+      "version": 1,
+      "work": "ge-li-tang-zhou-ddvv-gaussian-quotient"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "20ba6becf28c8930343e8e48bd7218e07929e18e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/20ba6becf28c8930343e8e48bd7218e07929e18e/D5/S3/Geometry/DDVV/GaussianDDVV.lean"
+      },
+      "lineage": "collected:ge-li-tang-zhou-ddvv-gaussian-quotient:s3",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\F": "\\mathbb F",
+        "\\norm": "\\lVert #1\\rVert",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ge-li-tang-zhou-ddvv-gaussian-quotient",
+      "scope": "in_scope",
+      "statement": "Let $U_1,\\ldots,U_m$ be independent uniform Frobenius unit vectors in\nthe self-adjoint $n\\times n$ matrices over $\\mathbb R,\\mathbb C$ or\n$\\mathbb H$, with $m,n\\ge1$, $\\beta=1,2,4$ respectively and\n$d=n+\\beta\\binom n2$. Take nonnegative radii $R=(R_i)$ independent\nof the directions with $S=\\sum_i R_i^2>0$ almost surely.\nFor $B_i=R_iU_i$, $p_i=R_i^2/S$ and the Frobenius norm,\n\\[\n \\E\\left(\\frac{\\sum_{i,j=1}^m\\norm{B_iB_j-B_jB_i}^2}{S^2}\n \\,\\middle|\\,R\\right)\n =\\frac{\\beta n(d-1)}{d^2}\\left(1-\\sum_i p_i^2\\right)\n \\le \\frac{\\beta n(d-1)}{d^2}(1-1/m).\n\\]\nFor $n>1$ equality holds exactly at equal radii.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp covariance bound for the Gaussian DDVV quotient – An answer to the question of Ge, Li, Tang and Zhou",
+      "toolchain": null,
+      "version": 1,
+      "work": "ge-li-tang-zhou-ddvv-gaussian-quotient"
+    }
+  ]
+}
